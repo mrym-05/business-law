@@ -16,7 +16,7 @@ function library() {
 }
 async function openChapter(id) {
     studyRoot.replaceChildren(element('p', 'Loading chapter…'));
-    try { const response = await fetch(`.data/chapters/chapter-${String(id).padStart(2, '0')}.json`); if (!response.ok) throw Error('Chapter unavailable'); currentChapter = await response.json(); if (!studyRoot.hidden) renderTopic(0); } catch (e) { studyRoot.replaceChildren(element('p', 'Could not load notes. Open the website through Live Server, not by double-clicking the HTML file.'), action('Back to library', library)); }
+    try { const response = await fetch(`./data/chapters/chapter-${String(id).padStart(2, '0')}.json`); if (!response.ok) throw Error('Chapter unavailable'); currentChapter = await response.json(); if (!studyRoot.hidden) renderTopic(0); } catch (e) { studyRoot.replaceChildren(element('p', 'Could not load notes. Open the website through Live Server, not by double-clicking the HTML file.'), action('Back to library', library)); }
 }
 function renderTopic(index) {
     const t = currentChapter.topics[index], state = studyProgress[t.id] || {}; studyRoot.replaceChildren();
