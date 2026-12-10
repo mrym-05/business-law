@@ -1,0 +1,413 @@
+{
+    "id": 1,
+    "title": "Legal principles and international law",
+    "edition": "2025–2026",
+    "source": "ICAEW Business Law Workbook 2025–2026, chapter 1 pp. 1–30; Kaplan Business Law 2025–2026, chapter 1. Additional clarification explicitly labelled. Not verified for 2027.",
+    "topics": [
+        {
+            "id": "1.1",
+            "title": "Types of law",
+            "pages": "6–9",
+            "notes": [
+                {
+                    "title": "Civil and criminal law",
+                    "detail": "Civil disputes seek remedies for private wrongs; parties can settle even during proceedings. Criminal proceedings are normally brought by the state to punish prohibited conduct and generally continue to verdict, although cases can be stopped. One event may produce both kinds of liability.",
+                    "quick": "Civil = remedy; criminal = punishment; both may apply."
+                },
+                {
+                    "title": "Legislation",
+                    "detail": "Parliament makes statute law and is sovereign. Judges interpret statutes. Primary legislation includes new Acts, codifying Acts (put case law into statute), consolidating Acts (combine amended laws) and enabling Acts (delegate lawmaking power). Secondary legislation is made under an Act; statutory instruments (SI) commonly contain technical detail made by ministers or departments.",
+                    "quick": "Primary = Acts; secondary = delegated rules; SI = statutory instrument."
+                },
+                {
+                    "title": "Case law",
+                    "detail": "Judicial precedent promotes consistent decisions: relevant binding decisions apply where facts are not materially different. Published judgments record reasons. Courts interpret statutes and may establish precedents about their application.",
+                    "quick": "Binding precedent + statutory interpretation."
+                },
+                {
+                    "title": "Changing law",
+                    "detail": "Social, technological and business changes can require legislation as well as new precedents. The Economic Crime and Corporate Transparency Act 2023 addresses economic crime and corporate transparency, including identity verification, changes to small company filing and failure to prevent fraud for large organisations. The workbook describes implementation as developing.",
+                    "quick": "ECCTA 2023: transparency, verification, filing and fraud prevention."
+                },
+                {
+                    "title": "How legislation is made",
+                    "detail": "Kaplan pp. 5–6: a Bill normally passes through the Commons and Lords before Royal Assent. Delegated legislation includes ministerial statutory instruments, local authority bye-laws and Orders in Council. Statute takes priority over inconsistent case law. Precedents may be binding or merely persuasive.",
+                    "quick": "Bill → both Houses → Royal Assent; statute prevails; binding vs persuasive."
+                },
+                {
+                    "title": "Remedies and case names",
+                    "detail": "Kaplan p. 3: civil remedies include damages, injunctions and specific performance. Criminal cases are commonly named R v defendant (Rex or Regina); an accused who is not found guilty is acquitted. Civil case names identify the parties.",
+                    "quick": "Civil: damages, injunction, specific performance; criminal: sentence or acquittal."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "Who normally brings a criminal case?",
+                    "answer": "The state, through the prosecution."
+                },
+                {
+                    "question": "What is enabling legislation?",
+                    "answer": "An Act granting authority to make delegated legislation."
+                },
+                {
+                    "question": "When does binding precedent apply?",
+                    "answer": "When the relevant earlier decision is binding and facts are not materially different."
+                },
+                {
+                    "question": "Which takes priority when statute conflicts with case law?",
+                    "answer": "Statute law."
+                },
+                {
+                    "question": "Name three forms of delegated legislation.",
+                    "answer": "Statutory instruments, bye-laws and Orders in Council."
+                }
+            ],
+            "trap": "The same conduct can have civil and criminal consequences.",
+            "example": "A contractor damages a customer’s property while committing a criminal offence: compensation and prosecution are separate possibilities.",
+            "table": [
+                [
+                    "Feature",
+                    "Civil",
+                    "Criminal"
+                ],
+                [
+                    "Parties",
+                    "Claimant / defendant",
+                    "Prosecution / accused"
+                ],
+                [
+                    "Burden",
+                    "Claimant",
+                    "Prosecution"
+                ],
+                [
+                    "Standard",
+                    "Balance of probabilities",
+                    "Beyond reasonable doubt"
+                ],
+                [
+                    "Outcome",
+                    "Damages or other remedy",
+                    "Punishment, e.g. fine"
+                ]
+            ]
+        },
+        {
+            "id": "1.2",
+            "title": "Courts, tribunals and ADR",
+            "pages": "9–12",
+            "notes": [
+                {
+                    "title": "Civil courts",
+                    "detail": "For the 2025–2026 exam, the workbooks describe three tracks: small claims (Kaplan: up to £10,000; ICAEW wording: less than £10,000), fast track (roughly £10,000–£25,000, usually no more than one day), and multi-track (over £25,000 or complex). Kaplan p. 9 clarifies that County Court hears all small claims, most fast-track and some multi-track cases; remaining claims go to High Court. These are syllabus descriptions, not a current procedural guide. The £10,000 boundary wording differs between the books.",
+                    "quick": "Workbook tracks: small claims, fast track, multi-track."
+                },
+                {
+                    "title": "Criminal courts",
+                    "detail": "Cases begin in Magistrates’ Court; serious offences go to Crown Court, usually with judge and jury. Crown Court hears some Magistrates’ appeals; High Court hears certain appeals; Court of Appeal (Criminal Division) and Supreme Court are higher appeal courts.",
+                    "quick": "Magistrates → Crown Court; higher appeals possible."
+                },
+                {
+                    "title": "Tribunals and ADR",
+                    "detail": "Tribunals are less formal, often used for employment disputes. Decisions bind parties but usually not future cases. ADR is for civil disputes. Arbitration uses an agreed independent decision-maker, not necessarily a lawyer; agreement governs process and decisions can be challenged in court. Expert determination and adjudication also involve decisions by outsiders. Mediation and conciliation help parties reach their own resolution.",
+                    "quick": "Arbitrator decides; mediator or conciliator facilitates."
+                },
+                {
+                    "title": "ADR trade-offs",
+                    "detail": "Potential benefits: expertise, lower cost, privacy, flexible remedies and speed. Drawbacks: court challenges, prolonged costs, lack of court timetable and solutions that may need voluntary compliance or litigation. Arbitration agreements are contracts.",
+                    "quick": "ADR can be cheaper and quicker, but not guaranteed."
+                },
+                {
+                    "title": "Court hierarchy and jurisdiction",
+                    "detail": "First instance means the initial hearing; appeal means review by another court. County Court handles civil matters including contract and tort. High Court has King’s Bench (called Queen’s Bench in Kaplan), Chancery and Family divisions. Magistrates mainly handle criminal cases but have some civil jurisdiction. Civil appeals may reach the Court of Appeal (Civil Division) and Supreme Court.",
+                    "quick": "First instance vs appeal; High Court has three divisions."
+                },
+                {
+                    "title": "ADR enforceability and trade-offs",
+                    "detail": "Arbitration requires agreement; disputes about its terms can reach court. Mediation and conciliation do not automatically produce binding agreements. ADR may offer privacy, specialist knowledge, lower costs, speed and tailored outcomes such as apologies or changed conduct. Costs and delay can increase if litigation follows; lack of a court timetable may slow resolution.",
+                    "quick": "ADR benefits are potential, not guaranteed; mediation is not automatically binding."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "Which court begins criminal proceedings?",
+                    "answer": "Magistrates’ Court."
+                },
+                {
+                    "question": "Can an arbitration decision be challenged in court?",
+                    "answer": "Yes."
+                },
+                {
+                    "question": "Does a tribunal decision usually bind future cases?",
+                    "answer": "No."
+                },
+                {
+                    "question": "Can a multi-track claim be heard in County Court?",
+                    "answer": "Yes, Kaplan expressly says some can."
+                },
+                {
+                    "question": "Does mediation automatically produce a legally binding solution?",
+                    "answer": "No."
+                }
+            ],
+            "trap": "ADR is not necessarily cheaper or faster than litigation.",
+            "example": "Two businesses agree to appoint an industry expert to resolve a contractual dispute instead of litigating.",
+            "table": null
+        },
+        {
+            "id": "1.3",
+            "title": "Human rights",
+            "pages": "12–14",
+            "notes": [
+                {
+                    "title": "Convention",
+                    "detail": "The European Convention on Human Rights protects rights including life, fair trial, liberty, privacy, family life, property, religion, expression, assembly, equality and freedom from slavery and torture. The European Court of Human Rights in Strasbourg is outside the EU.",
+                    "quick": "ECHR remains relevant after Brexit."
+                },
+                {
+                    "title": "Human Rights Act 1998",
+                    "detail": "Incorporates Convention rights into UK law; public bodies must respect them. New legislation requires a compatibility statement, but government can proceed despite incompatibility. Courts interpret statutes and common law compatibly where possible and consider Strasbourg judgments.",
+                    "quick": "Interpret compatibly where possible; public bodies must respect rights."
+                },
+                {
+                    "title": "Incompatibility",
+                    "detail": "Courts may declare primary legislation incompatible but cannot strike it out on that basis; incompatible secondary legislation may be struck out.",
+                    "quick": "Primary: declaration; secondary: possible cancellation."
+                },
+                {
+                    "title": "Convention rights",
+                    "detail": "Both workbooks list examples including life, fair trial, liberty, privacy and family life, property, free elections, non-discrimination, expression, religion, assembly, and protection from slavery and torture. The Strasbourg court is separate from the EU.",
+                    "quick": "Know examples of protected rights and freedoms."
+                },
+                {
+                    "title": "Limits of the Human Rights Act",
+                    "detail": "The workbook states that incompatible secondary legislation may be cancelled, whereas primary legislation cannot be invalidated merely for incompatibility. Additional legal clarification (not stated in the workbook): cancellation of secondary legislation is subject to whether primary legislation prevents removal of the incompatibility.",
+                    "quick": "Primary legislation remains valid; secondary legislation may be cancelled subject to limits."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "Can incompatible primary legislation be struck out under the Act?",
+                    "answer": "No; a declaration of incompatibility may be made."
+                },
+                {
+                    "question": "Is the Strasbourg court an EU institution?",
+                    "answer": "No."
+                },
+                {
+                    "question": "Can government proceed with a Bill despite incompatibility?",
+                    "answer": "Yes, with the relevant statement of incompatibility."
+                }
+            ],
+            "trap": "A declaration does not invalidate an Act of Parliament.",
+            "example": "A court chooses the Convention-compatible reading of an ambiguous statute.",
+            "table": null
+        },
+        {
+            "id": "1.4",
+            "title": "International law",
+            "pages": "14–16",
+            "notes": [
+                {
+                    "title": "Choice of laws and UNCISG",
+                    "detail": "Parties can agree applicable law. The UN Convention on Contracts for the International Sale of Goods concerns commercial goods sold between businesses in different states. Exclusions include substantial labour, buyer supplying most materials, personal/household purchases, auctions, electricity, aircraft and investments.",
+                    "quick": "Commercial international goods; check exclusions."
+                },
+                {
+                    "title": "Obligations",
+                    "detail": "Buyer pays and completes payment formalities. Seller delivers at agreed place/time (or convention rules and reasonable time if unspecified), supplies agreed quantity, quality, description and packaging or convention conformity requirements. Breach may give rise to damages.",
+                    "quick": "Buyer pays; seller delivers conforming goods."
+                },
+                {
+                    "title": "Passage of risk",
+                    "detail": "For carriage, risk passes at agreed place or first carrier if unspecified. Without carriage, when buyer takes goods or they are at buyer’s disposal. Goods sold in transit: at conclusion of contract, as summarised in the workbook.",
+                    "quick": "Carriage: agreed place/first carrier; no carriage: takeover; transit: contract."
+                },
+                {
+                    "title": "ICC Incoterms",
+                    "detail": "All transport: EXW, FCA, CPT, CIP, DAP, DPU, DDP. Sea only: FAS, FOB, CFR, CIF. EXW imposes minimum seller obligations; DDP maximum. Terms allocate transport, insurance, freight and duty responsibilities.",
+                    "quick": "EXW minimum; DDP maximum; FAS/FOB/CFR/CIF sea only."
+                },
+                {
+                    "title": "Incoterms: full names and scope",
+                    "detail": "Both books explain that parties can adopt standard trade terms allocating delivery, freight, insurance and customs costs. ICAEW p. 16 lists EXW (Ex Works), FCA (Free Carrier), CPT (Carriage Paid To), CIP (Carriage and Insurance Paid To), DAP (Delivered at Place), DPU (Delivered at Place Unloaded), DDP (Delivered Duty Paid); sea-only FAS (Free Alongside Ship), FOB (Free On Board), CFR (Cost and Freight), CIF (Cost, Insurance and Freight). EXW means goods made available for collection; DDP means delivery to the named destination with seller paying delivery costs and duties. The supplied text does not explain each intermediate term individually.",
+                    "quick": "EXW minimum; DDP maximum; seven any-mode and four sea-only terms."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "Does the convention cover household purchases?",
+                    "answer": "No."
+                },
+                {
+                    "question": "Which term gives maximum seller obligations?",
+                    "answer": "DDP (delivered duty paid)."
+                },
+                {
+                    "question": "When does risk pass for carriage if no place is specified?",
+                    "answer": "On transfer to the first carrier."
+                },
+                {
+                    "question": "Which four Incoterms are sea-only?",
+                    "answer": "FAS, FOB, CFR and CIF."
+                },
+                {
+                    "question": "Who arranges collection under EXW in the workbook example?",
+                    "answer": "The buyer."
+                },
+                {
+                    "question": "What happens if no delivery time is agreed under UNCISG?",
+                    "answer": "Seller delivers within a reasonable time after contract formation."
+                }
+            ],
+            "trap": "Do not confuse the convention’s scope with Incoterms.",
+            "example": "A commercial equipment sale between businesses in different countries may fall within the convention; a household purchase does not.",
+            "table": null
+        },
+        {
+            "id": "1.5",
+            "title": "Islamic finance",
+            "pages": "16–17",
+            "notes": [
+                {
+                    "title": "Sharia and riba",
+                    "detail": "Islamic finance is governed by Sharia law. For the workbook’s exam purposes, riba (unlawful gain) is treated as a prohibition on paying or receiving interest. Profit generation and sharing can be used instead.",
+                    "quick": "Riba: interest prohibited; profit-based structures possible."
+                },
+                {
+                    "title": "Savings and loans",
+                    "detail": "In the workbook’s savings example, the customer invests and the bank manages assets, returning investment and earned profit less management fee. In its asset finance example, the bank buys the asset and resells at a predetermined markup; the example describes ownership transferring after final instalment.",
+                    "quick": "Investment profit or asset resale markup, not interest."
+                },
+                {
+                    "title": "Traditional versus Islamic arrangements",
+                    "detail": "Traditional savings treat the depositor as lender and bank as borrower; interest is paid. In the workbook’s Islamic example the customer invests and the bank manages the investment. Traditional asset loans involve capital repayment plus interest; the alternative is an asset purchase and resale at profit. These are illustrative structures, not universal ownership rules.",
+                    "quick": "Compare lender/borrower with investor/manager; interest with asset resale profit."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "What is riba in the workbook’s simplified treatment?",
+                    "answer": "Charging or receiving interest."
+                },
+                {
+                    "question": "How can asset finance avoid interest?",
+                    "answer": "The financier buys and resells an asset at an agreed profit."
+                }
+            ],
+            "trap": "The workbook examples are simplified, not a universal rule for every Islamic finance contract.",
+            "example": "A financier purchases equipment and resells it at a disclosed fixed markup.",
+            "table": null
+        },
+        {
+            "id": "1.6",
+            "title": "Sustainability and UK law",
+            "pages": "18–20",
+            "notes": [
+                {
+                    "title": "Environmental",
+                    "detail": "Environment Act 2021 enables binding environmental targets. Strategic Report and Directors’ Report Regulations 2013 require relevant environmental reporting by quoted companies. Companies Act 2006 s172 requires directors to promote success for members as a whole while considering community and environmental impacts among other factors.",
+                    "quick": "Environment Act; strategic reporting; s172."
+                },
+                {
+                    "title": "Social and governance",
+                    "detail": "Equality Act 2010 addresses protected characteristics; Employment Rights Act 1996 employment rights; National Minimum Wage Act 1998 minimum pay; Modern Slavery Act 2015 certain annual supply-chain statements. Bribery Act 2010, POCA 2002 and Money Laundering Regulations 2017 address financial crime. Data Protection Act 2018 regulates personal data.",
+                    "quick": "Know the purpose of each Act."
+                },
+                {
+                    "title": "Impacts and dependencies",
+                    "detail": "Impacts are effects of the organisation on society, environment and governance; relevant to wider stakeholders and sometimes financially material. Dependencies are ESG factors affecting the organisation’s ability to create value, especially relevant to investors and financial materiality. Considering both aligns with double materiality.",
+                    "quick": "Impacts = outward; dependencies = inward."
+                },
+                {
+                    "title": "Sustainability versus ESG",
+                    "detail": "Sustainability considers society, environmental limits and economic wellbeing, including outward impacts and inward dependencies. ESG focuses on risks and opportunities affecting enterprise value. Accountants support reliable reporting. Environmental targets include air, water, biodiversity and waste; quoted companies report environmental matters where needed to understand business development, performance or position.",
+                    "quick": "Sustainability broader; ESG enterprise value; environmental reporting has a relevance condition."
+                },
+                {
+                    "title": "Social and governance requirements",
+                    "detail": "Equality Act protected characteristics: age, disability, gender reassignment, marriage and civil partnership, pregnancy and maternity, race, religion or belief, sex and sexual orientation. Employment Rights Act includes flexible working and family-friendly rights; minimum wage varies by age. Financial crime controls include customer due diligence, training and suspicious transaction reporting. Data protection governs lawful handling, sharing and retention of personal information.",
+                    "quick": "Know protected characteristics and purposes of employment, financial crime and data laws."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "Which Act enables binding environmental targets?",
+                    "answer": "Environment Act 2021."
+                },
+                {
+                    "question": "What is a dependency?",
+                    "answer": "An ESG factor affecting the organisation’s ability to create or maintain value."
+                },
+                {
+                    "question": "How might an outward environmental impact become financially material?",
+                    "answer": "Clean-up costs, legal risk, loss of licences or reduced customer demand."
+                }
+            ],
+            "trap": "An outward impact can also become financially material.",
+            "example": "Water pollution is an impact; reliance on scarce water is a dependency.",
+            "table": null
+        },
+        {
+            "id": "1.7",
+            "title": "Law and professional ethics",
+            "pages": "20–23",
+            "notes": [
+                {
+                    "title": "Fundamental principles",
+                    "detail": "Integrity: honesty. Objectivity: unbiased judgement. Professional competence and due care: maintain knowledge and act diligently to standards. Confidentiality: protect information and avoid misuse. Professional behaviour: comply with law and avoid discrediting the profession. Legal conduct is not necessarily ethical.",
+                    "quick": "Integrity, objectivity, competence and due care, confidentiality, professional behaviour."
+                },
+                {
+                    "title": "Threats",
+                    "detail": "Self-interest: financial or personal benefit. Self-review: evaluating own work. Advocacy: promoting a client’s position. Familiarity: close or long relationships. Intimidation: pressure or threats. In business, legitimate promotion that is not false or misleading generally does not create advocacy threat. In practice, examples include fee dependence, reviewing own systems, promoting audit client shares, family ties and threatened dismissal.",
+                    "quick": "Self-interest, self-review, advocacy, familiarity, intimidation."
+                },
+                {
+                    "title": "Safeguards",
+                    "detail": "Identify and assess threats; apply effective safeguards or refrain if they cannot be addressed. Business safeguards include ethical leadership, reporting channels without retaliation, performance monitoring, oversight, internal controls, competent recruitment and training. Practice safeguards include independent review, separate teams and reporting lines, another firm reperforming work, extra resources, disclosure of referral fees, managing client revenue dependence and complaint procedures.",
+                    "quick": "Identify → assess → safeguard or decline."
+                },
+                {
+                    "title": "Threats in business versus public practice",
+                    "detail": "Business: bonus incentives or job insecurity (self-interest); checking own data (self-review); family influence or valuable gifts (familiarity); threatened dismissal or dominant manager (intimidation). Practice: client fee dependence, contingent fees or employment negotiations (self-interest); reviewing own systems or former client staff on team (self-review); promoting audit client shares or acting as litigation advocate (advocacy); family links, long association or gifts (familiarity); threats of dismissal, litigation or fee pressure (intimidation).",
+                    "quick": "Classify the underlying threat, not just the job title."
+                },
+                {
+                    "title": "Matching safeguards to threats",
+                    "detail": "Independent review can address self-review; additional qualified staff and time can address self-interest; separate teams and reporting lines may address self-review, advocacy or familiarity; another firm reperforming work may address any of the five threats; disclosure of referral commission may address self-interest. Firm-level controls include ethics leadership, compliance monitoring, training, complaint processes and managing dependence on a single client. If threats cannot be reduced adequately, decline or end the activity.",
+                    "quick": "Match safeguard to threat; decline if unresolved."
+                }
+            ],
+            "recall": [
+                {
+                    "question": "Reviewing your own prior work creates which threat?",
+                    "answer": "Self-review."
+                },
+                {
+                    "question": "What if a significant threat cannot be effectively addressed?",
+                    "answer": "Refrain from the action or relationship."
+                },
+                {
+                    "question": "Name the five fundamental principles.",
+                    "answer": "Integrity, objectivity, professional competence and due care, confidentiality, professional behaviour."
+                },
+                {
+                    "question": "A client threatens to withdraw other work unless the accountant agrees. Which threat?",
+                    "answer": "Intimidation."
+                },
+                {
+                    "question": "A firm promotes shares in its audit client. Which threat?",
+                    "answer": "Advocacy."
+                },
+                {
+                    "question": "Does truthful promotion of an employer’s legitimate aims generally create an advocacy threat?",
+                    "answer": "No, according to the workbook."
+                }
+            ],
+            "trap": "Being legal does not automatically make an action ethical.",
+            "example": "An accountant asked to review a system they designed faces a self-review threat; independent review may help.",
+            "table": null
+        }
+    ]
+}
